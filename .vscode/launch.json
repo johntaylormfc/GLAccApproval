@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Local Business Central",
+            "type": "al",
+            "request": "launch",
+            "server": "http://localhost",
+            "port": 7149,
+            "serverInstance": "BC",
+            "authentication": "UserPassword",
+            "startupObjectType": "Page",
+            "startupObjectId": 22,
+            "breakOnError": true
+        }
+    ]
+}

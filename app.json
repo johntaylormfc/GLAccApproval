@@ -1,0 +1,35 @@
+{
+  "id": "c1d42f3a-5c7e-4f8a-b9e1-2f3a4c5d6e7f",
+  "name": "GLAccApproval",
+  "publisher": "johntaylormfc",
+  "version": "1.0.0.0",
+  "brief": "G/L Account Approval Workflow for Business Central",
+  "description": "Adds G/L Account approval workflow using the standard Business Central approval and workflow framework. Requires approval for new G/L Accounts and material changes to existing approved accounts.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "https://github.com/johntaylormfc/GLAccApproval",
+  "logo": "",
+  "dependencies": [
+    {
+      "appId": "437dbf0e-84ff-417a-965d-ed2bb9910972",
+      "name": "BaseApp",
+      "publisher": "Microsoft",
+      "version": "25.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "25.0.0.0",
+  "idRange": {
+    "from": 50000,
+    "to": 99999
+  },
+  "runtime": "13.0",
+  "features": [
+    "TranslationFile",
+    "NoImplicitWith"
+  ],
+  "contextSensitiveHelpUrl": "https://github.com/johntaylormfc/GLAccApproval/help",
+  "showMyCode": true
+}
